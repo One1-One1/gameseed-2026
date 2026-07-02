@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b1pwrn17n0n18"
-path="res://.godot/imported/tileset_transp.png-e6d60e883dc5a67a94722cc897abd81d.ctex"
+uid="uid://dhjbwv2nlpywn"
+path="res://.godot/imported/asteroid_bg.png-eff630573ee3640cdd287160ccda1d0f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/level/tileset_transp.png"
-dest_files=["res://.godot/imported/tileset_transp.png-e6d60e883dc5a67a94722cc897abd81d.ctex"]
+source_file="res://assets/level/asteroid_bg.png"
+dest_files=["res://.godot/imported/asteroid_bg.png-eff630573ee3640cdd287160ccda1d0f.ctex"]
 
 [params]
 

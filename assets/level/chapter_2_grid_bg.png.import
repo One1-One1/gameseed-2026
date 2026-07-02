@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dhjbwv2nlpywn"
-path="res://.godot/imported/asteroid_grid_bg.png-4a3dc4133391c836723fe25c57c51c04.ctex"
+uid="uid://dpn6m6gv58j6"
+path="res://.godot/imported/chapter_2_grid_bg.png-2322fb9d6ccfcec8f9374ecb851f6c4a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/level/asteroid_grid_bg.png"
-dest_files=["res://.godot/imported/asteroid_grid_bg.png-4a3dc4133391c836723fe25c57c51c04.ctex"]
+source_file="res://assets/level/chapter_2_grid_bg.png"
+dest_files=["res://.godot/imported/chapter_2_grid_bg.png-2322fb9d6ccfcec8f9374ecb851f6c4a.ctex"]
 
 [params]
 

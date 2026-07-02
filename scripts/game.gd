@@ -6,6 +6,7 @@ extends Node2D
 @onready var hud: Control = $"UI/HUD"
 @onready var dialogue_box := $DialogueBox
 @onready var camera: Camera2D = $Camera2D
+@onready var grid_background: TextureRect = $GridBackground
 
 var level: LevelData = null
 
@@ -20,6 +21,10 @@ func _ready() -> void:
 	level = LevelLoader.load_level(current_level_path, grid)
 	hud.setup(player, level)
 	grid.grid_ready.emit()
+
+	var size = grid.size * 128
+	grid_background.size = Vector2(size, size)
+	grid_background.position = Vector2(0, 0)
 
 	camera.setup_camera(grid.size)
 	
