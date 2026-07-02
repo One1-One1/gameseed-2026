@@ -1,9 +1,10 @@
 class_name Camera
 extends Camera2D
 
+const CELL_SIZE := 128
 
 func setup_camera(grid_size: int) -> void:
-	var grid_pixel_size = grid_size * 64
+	var grid_pixel_size = grid_size * CELL_SIZE
 	position = Vector2(grid_pixel_size / 2.0, grid_pixel_size / 2.0)
 
 	var viewport_size = get_viewport().get_visible_rect().size

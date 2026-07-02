@@ -145,7 +145,7 @@ animations = [{
 script = ExtResource("1_mdl7e")
 
 [node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=630635988]
-scale = Vector2(0.08823531, 0.08823531)
+scale = Vector2(0.17, 0.17)
 sprite_frames = SubResource("SpriteFrames_rafx0")
 animation = &"idle_right"
 frame_progress = 0.26402527

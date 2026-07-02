@@ -4,6 +4,8 @@ extends Node2D
 @onready var grid: TileMapLayer = get_parent()
 @onready var sfx_found := $"SFX_Found"
 
+const MOVE_SPEED := 1000.0
+
 var cell := Vector2i(1, 7)
 
 var is_chasing := false
@@ -64,7 +66,7 @@ func step(player_cell: Vector2i) -> void:
 
 	cell = Vector2i(path[1])
 	var target_pos = grid.map_to_local(cell)
-	var duration = position.distance_to(target_pos) / 600.0
+	var duration = position.distance_to(target_pos) / MOVE_SPEED
 
 	create_tween().tween_property(
 		self,

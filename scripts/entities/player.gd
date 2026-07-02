@@ -10,7 +10,7 @@ signal is_alive_changed(is_alive: bool)
 @onready var movement: MovementController = $Movement
 @onready var sprite: AnimatedSprite2D = $Sprite2D
 
-const MOVE_SPEED := 600.0
+const MOVE_SPEED := 1000.0
 var is_moving := false
 var current_cell := Vector2i.ZERO
 var last_dir := Vector2i.ZERO

@@ -6,6 +6,7 @@ extends Node2D
 
 var path_index := 0
 
+const MOVE_SPEED := 1000.0
 
 func _ready() -> void:
 	add_to_group("asteroids")
@@ -15,7 +16,7 @@ func _ready() -> void:
 func step() -> void:
 	path_index = (path_index + 1) % path.size()
 	var target_pos = grid.map_to_local(path[path_index])
-	var duration = position.distance_to(target_pos) / 600.0
+	var duration = position.distance_to(target_pos) / MOVE_SPEED
 
 	if path_index == 0:
 		position = target_pos
