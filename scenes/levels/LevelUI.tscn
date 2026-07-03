@@ -17,6 +17,8 @@
 [ext_resource type="Texture2D" uid="uid://b8uln8ysxxxrn" path="res://assets/ui/buttons/retry_click.png" id="8_p8r62"]
 [ext_resource type="Texture2D" uid="uid://crk30jydicne3" path="res://assets/ui/buttons/retry_hover.png" id="9_4gpf0"]
 [ext_resource type="Texture2D" uid="uid://bjjtf15dktaiv" path="res://assets/hud/bar_fragile_base.png" id="9_b2u2u"]
+[ext_resource type="Texture2D" uid="uid://dxmaru531ieyf" path="res://assets/hud/bar_fire_base.png" id="11_f42uu"]
+[ext_resource type="Texture2D" uid="uid://dcqwdpvt1e7gv" path="res://assets/hud/bar_fire_1.png" id="12_grhif"]
 
 [node name="LevelUI" type="CanvasLayer" unique_id=792363502]
 
@@ -115,6 +117,14 @@ max_value = 4.0
 step = 0.0
 texture_under = ExtResource("9_b2u2u")
 texture_progress = ExtResource("8_33kpn")
+
+[node name="FlammableProgressBar" type="TextureProgressBar" parent="HUD/LeftPanel/MarginContainer/VBoxContainer/ParcelContainer" unique_id=230696575]
+unique_name_in_owner = true
+layout_mode = 2
+max_value = 3.0
+step = 0.0
+texture_under = ExtResource("11_f42uu")
+texture_progress = ExtResource("12_grhif")
 
 [node name="ParcelStatus" type="Label" parent="HUD/LeftPanel/MarginContainer/VBoxContainer/ParcelContainer" unique_id=1592924229]
 unique_name_in_owner = true

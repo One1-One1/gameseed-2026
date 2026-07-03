@@ -7,6 +7,7 @@ extends Control
 @onready var player_image: TextureRect = %PlayerImage
 
 @onready var fragile_bar: TextureProgressBar = %FragileProgressBar
+@onready var flammable_bar: TextureProgressBar = %FlammableProgressBar
 @onready var stopwatch: TextureProgressBar = %StopWatch
 @onready var clockhand: Sprite2D = %ClockHand
 
@@ -22,6 +23,13 @@ const PARCEL_TEXTURES = {
 const PLAYER_TEXTURES = {
 	"alive": preload("res://assets/sprites/characters/player/cahyo.png"),
 	"dead": preload("res://assets/sprites/characters/player/cahyo_dead.png")
+}
+
+const FLAMMABLE_BAR_TEXTURES = {
+	0: preload("res://assets/hud/bar_fire_base.png"),
+	1: preload("res://assets/hud/bar_fire_1.png"),
+	2: preload("res://assets/hud/bar_fire_2.png"),
+	3: preload("res://assets/hud/bar_fire_3.png"),
 }
 
 
@@ -56,23 +64,41 @@ func update_parcel_status(player: Player) -> void:
 		Parcel.Type.NORMAL:
 			parcel_status_label.text = ""
 			fragile_bar.visible = false
+			flammable_bar.visible = false
 
 		Parcel.Type.FRAGILE:
+			fragile_bar.visible = true
+			flammable_bar.visible = false
+
 			parcel_status_label.text = "FRAGILE: %d dashes left" % player.fragile_dashes
 			fragile_bar.max_value = player.max_fragile_dashes
-			fragile_bar.visible = true
+			
 			var tween = create_tween()
 			tween.tween_property(fragile_bar, "value", player.fragile_dashes, 0.2)
 			
 		Parcel.Type.FLAMMABLE:
 			fragile_bar.visible = false
+			flammable_bar.visible = true
+
+			flammable_bar.max_value = 3
+
 			if player.is_burning:
-				parcel_status_label.text = "BURNING! %d turns left" % (4 - player.burn_turns)
+				var remaining := 4 - player.burn_turns
+
+				parcel_status_label.text = "BURNING! %d turns left" % remaining
+
+				var tween = create_tween()
+				tween.tween_property(flammable_bar, "value", remaining, 0.2)
+
 			else:
+				flammable_bar.value = 3
 				parcel_status_label.text = "HEAT: %d/3" % player.heat_gauge
+				flammable_bar.texture_progress = FLAMMABLE_BAR_TEXTURES[player.heat_gauge]
 
 		_:
 			parcel_status_label.text = ""
+			fragile_bar.visible = false
+			flammable_bar.visible = false
 			
 
 func update_star_requirements(moves_left: int, level: LevelData) -> void:
