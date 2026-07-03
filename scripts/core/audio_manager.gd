@@ -45,6 +45,11 @@ func _ready() -> void:
 	sfx_player.stream = AudioStreamPolyphonic.new()
 	sfx_player.play()
 
+	SaveData.load()
+	set_master_volume(SaveData.settings["master_volume"])
+	set_bgm_volume(SaveData.settings["bgm_volume"])
+	set_sfx_volume(SaveData.settings["sfx_volume"])
+
 
 func play_ui(sound: UI) -> void:
 	var stream: AudioStream = UI_SOUNDS.get(sound, null)
