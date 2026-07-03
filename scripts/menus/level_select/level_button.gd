@@ -1,9 +1,15 @@
 class_name LevelButton
 extends TextureButton
 
+@onready var checkmark: TextureRect = $TextureRect
+
 @export_file("*.json") var level_path: String
 @export var chapter := 1
 @export_file("*.tscn") var chapter_scene: String
+
+
+func _ready() -> void:
+	checkmark.visible = SaveData.is_completed(level_path)
 
 
 func _pressed() -> void:

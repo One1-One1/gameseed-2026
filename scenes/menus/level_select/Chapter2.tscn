@@ -12,6 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://blp7544ecu7lg" path="res://assets/ui/level_select/lvl_ch2_var1.png" id="10_wxj6b"]
 [ext_resource type="Script" uid="uid://bojvvskyu3eni" path="res://scripts/menus/level_select/level_button.gd" id="11_xd0bo"]
 [ext_resource type="Texture2D" uid="uid://btfe20tj4cb0d" path="res://assets/ui/level_select/lvl_ch2_var2.png" id="12_1gr86"]
+[ext_resource type="Texture2D" uid="uid://6e5vitjpuv3l" path="res://assets/ui/level_select/check.png" id="12_xd0bo"]
 [ext_resource type="Texture2D" uid="uid://bmqif7rtr6wn8" path="res://assets/ui/level_select/lvl_ch2_var3.png" id="13_mygpg"]
 [ext_resource type="Texture2D" uid="uid://dw7lcedcg1351" path="res://assets/ui/level_select/lvl_ch2_var4.png" id="14_i5d1i"]
 
@@ -122,6 +123,15 @@ text = "1"
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="TextureRect" type="TextureRect" parent="TextureButton" unique_id=33212654]
+layout_mode = 0
+offset_left = 126.0
+offset_top = 106.0
+offset_right = 202.0
+offset_bottom = 182.0
+texture = ExtResource("12_xd0bo")
+expand_mode = 1
+
 [node name="TextureButton2" type="TextureButton" parent="." unique_id=1785039429]
 layout_mode = 0
 offset_left = 379.0
@@ -147,6 +157,15 @@ theme_override_font_sizes/font_size = 50
 text = "2"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="TextureButton2" unique_id=2052884461]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 93.0
+offset_right = 186.0
+offset_bottom = 169.0
+texture = ExtResource("12_xd0bo")
+expand_mode = 1
 
 [node name="TextureButton3" type="TextureButton" parent="." unique_id=367819113]
 layout_mode = 0
@@ -174,6 +193,15 @@ text = "3"
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="TextureRect" type="TextureRect" parent="TextureButton3" unique_id=661249423]
+layout_mode = 0
+offset_left = 108.0
+offset_top = 93.0
+offset_right = 184.0
+offset_bottom = 169.0
+texture = ExtResource("12_xd0bo")
+expand_mode = 1
+
 [node name="TextureButton4" type="TextureButton" parent="." unique_id=1385720350]
 layout_mode = 0
 offset_left = 725.0
@@ -200,6 +228,15 @@ text = "4"
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="TextureRect" type="TextureRect" parent="TextureButton4" unique_id=1071224626]
+layout_mode = 0
+offset_left = 122.0
+offset_top = 95.0
+offset_right = 198.0
+offset_bottom = 171.0
+texture = ExtResource("12_xd0bo")
+expand_mode = 1
+
 [node name="TextureButton5" type="TextureButton" parent="." unique_id=141871974]
 layout_mode = 0
 offset_left = 920.0
@@ -225,6 +262,15 @@ theme_override_font_sizes/font_size = 50
 text = "5"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="TextureButton5" unique_id=1421598349]
+layout_mode = 0
+offset_left = 111.0
+offset_top = 89.0
+offset_right = 187.0
+offset_bottom = 165.0
+texture = ExtResource("12_xd0bo")
+expand_mode = 1
 
 [connection signal="pressed" from="HBoxContainer/MarginContainer/VBoxContainer/PrevButton" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="HBoxContainer/MarginContainer2/VBoxContainer/NextButton" to="." method="_on_button_pressed_2"]

@@ -23,6 +23,7 @@ const CHAPTER_THEMES = {
 		"bg_color": Color("950037"),
 	},
 }
+
 var level: LevelData = null
 
 static var current_level_path := ""
@@ -80,6 +81,7 @@ func game_over() -> void:
 
 func win() -> void:
 	last_stars = calculate_stars()
+	SaveData.set_stars(Game.current_level_path, last_stars)
 	await get_tree().create_timer(0.2).timeout
 	get_tree().change_scene_to_file("res://scenes/ui/Win.tscn")
 
