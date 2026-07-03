@@ -4,10 +4,25 @@ extends Node2D
 @onready var player: Player = $Grid/Player
 @onready var grid: Grid = $Grid
 @onready var hud: Control = $"UI/HUD"
+@onready var left_panel: ColorRect = $"UI/HUD/LeftPanel/ColorRect"
+@onready var right_panel: ColorRect = $"UI/HUD/RightPanel/ColorRect"
+@onready var background: ColorRect = $"Background/ColorRect"
 @onready var dialogue_box := $DialogueBox
 @onready var camera: Camera2D = $Camera2D
 @onready var grid_background: TextureRect = $GridBackground
 
+const CHAPTER_THEMES = {
+	1: {
+		"grid_bg": preload("res://assets/level/chapter_1_grid_bg.png"),
+		"panel_color": Color("120a32"),
+		"bg_color": Color("8d7ada"),
+	},
+	2: {
+		"grid_bg": preload("res://assets/level/chapter_2_grid_bg.png"),
+		"panel_color": Color("3b0100"),
+		"bg_color": Color("950037"),
+	},
+}
 var level: LevelData = null
 
 static var current_level_path := ""
@@ -25,6 +40,14 @@ func _ready() -> void:
 	var size = grid.size * 128
 	grid_background.size = Vector2(size, size)
 	grid_background.position = Vector2(0, 0)
+
+	var theme = CHAPTER_THEMES.get(current_chapter, null)
+
+	background.color = theme["bg_color"]
+	grid_background.texture = theme["grid_bg"]
+	var color = theme["panel_color"]
+	left_panel.color = color
+	right_panel.color = color
 
 	camera.setup_camera(grid.size)
 	
