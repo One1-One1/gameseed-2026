@@ -9,10 +9,9 @@
 [ext_resource type="Texture2D" uid="uid://cgnr0pw5eqpyd" path="res://assets/ui/buttons/bt_next.png" id="7_mxodd"]
 [ext_resource type="Texture2D" uid="uid://klytpe2vmavn" path="res://assets/ui/buttons/bt_next_click.png" id="8_mtoxw"]
 [ext_resource type="Texture2D" uid="uid://bd4wu7r1ucion" path="res://assets/ui/buttons/bt_next_hover.png" id="9_wxj6b"]
-[ext_resource type="Texture2D" uid="uid://blp7544ecu7lg" path="res://assets/ui/level_select/lvl_ch2_var1.png" id="10_wxj6b"]
-[ext_resource type="Script" uid="uid://bojvvskyu3eni" path="res://scripts/menus/level_select/level_button.gd" id="11_xd0bo"]
+[ext_resource type="PackedScene" uid="uid://eun7c678beyw" path="res://scenes/menus/level_select/LevelButton.tscn" id="10_wxj6b"]
+[ext_resource type="Texture2D" uid="uid://blp7544ecu7lg" path="res://assets/ui/level_select/lvl_ch2_var1.png" id="11_wxj6b"]
 [ext_resource type="Texture2D" uid="uid://btfe20tj4cb0d" path="res://assets/ui/level_select/lvl_ch2_var2.png" id="12_1gr86"]
-[ext_resource type="Texture2D" uid="uid://6e5vitjpuv3l" path="res://assets/ui/level_select/check.png" id="12_xd0bo"]
 [ext_resource type="Texture2D" uid="uid://bmqif7rtr6wn8" path="res://assets/ui/level_select/lvl_ch2_var3.png" id="13_mygpg"]
 [ext_resource type="Texture2D" uid="uid://dw7lcedcg1351" path="res://assets/ui/level_select/lvl_ch2_var4.png" id="14_i5d1i"]
 
@@ -97,180 +96,65 @@ texture_disabled = ExtResource("8_mtoxw")
 ignore_texture_size = true
 stretch_mode = 5
 
-[node name="TextureButton" type="TextureButton" parent="." unique_id=440642683]
+[node name="TextureButton" parent="." unique_id=261544285 instance=ExtResource("10_wxj6b")]
 layout_mode = 0
-offset_left = 149.0
-offset_top = 265.0
-offset_right = 372.0
-offset_bottom = 488.0
-texture_normal = ExtResource("10_wxj6b")
-ignore_texture_size = true
-stretch_mode = 0
-script = ExtResource("11_xd0bo")
+offset_left = 151.0
+offset_top = 293.0
+offset_right = 344.0
+offset_bottom = 486.0
+level_number = "1"
 level_path = "res://levels/ch_02/level_01.json"
+button_texture = ExtResource("11_wxj6b")
 chapter = 2
 chapter_scene = "uid://cp10u6gqax31"
 
-[node name="Label" type="Label" parent="TextureButton" unique_id=1738233305]
-layout_mode = 1
-offset_left = 84.0
-offset_top = 72.0
-offset_right = 130.0
-offset_bottom = 141.0
-theme_override_fonts/font = ExtResource("3_ad3o4")
-theme_override_font_sizes/font_size = 50
-text = "1"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="TextureRect" type="TextureRect" parent="TextureButton" unique_id=33212654]
+[node name="TextureButton2" parent="." unique_id=2090417452 instance=ExtResource("10_wxj6b")]
 layout_mode = 0
-offset_left = 126.0
-offset_top = 106.0
-offset_right = 202.0
-offset_bottom = 182.0
-texture = ExtResource("12_xd0bo")
-expand_mode = 1
-
-[node name="TextureButton2" type="TextureButton" parent="." unique_id=1785039429]
-layout_mode = 0
-offset_left = 379.0
-offset_top = 145.0
-offset_right = 572.0
-offset_bottom = 338.0
-texture_normal = ExtResource("12_1gr86")
-ignore_texture_size = true
-stretch_mode = 0
-script = ExtResource("11_xd0bo")
+offset_left = 370.0
+offset_top = 144.0
+offset_right = 563.0
+offset_bottom = 337.0
+level_number = "2"
 level_path = "res://levels/ch_02/level_02.json"
+button_texture = ExtResource("12_1gr86")
 chapter = 2
 chapter_scene = "uid://cp10u6gqax31"
 
-[node name="Label" type="Label" parent="TextureButton2" unique_id=1455748222]
+[node name="TextureButton3" parent="." unique_id=2062038882 instance=ExtResource("10_wxj6b")]
 layout_mode = 0
-offset_left = 77.0
-offset_top = 61.0
-offset_right = 123.0
-offset_bottom = 130.0
-theme_override_fonts/font = ExtResource("3_ad3o4")
-theme_override_font_sizes/font_size = 50
-text = "2"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="TextureRect" type="TextureRect" parent="TextureButton2" unique_id=2052884461]
-layout_mode = 0
-offset_left = 110.0
-offset_top = 93.0
-offset_right = 186.0
-offset_bottom = 169.0
-texture = ExtResource("12_xd0bo")
-expand_mode = 1
-
-[node name="TextureButton3" type="TextureButton" parent="." unique_id=367819113]
-layout_mode = 0
-offset_left = 530.0
-offset_top = 423.0
-offset_right = 723.0
-offset_bottom = 616.0
-texture_normal = ExtResource("13_mygpg")
-ignore_texture_size = true
-stretch_mode = 0
-script = ExtResource("11_xd0bo")
+offset_left = 528.0
+offset_top = 397.0
+offset_right = 721.0
+offset_bottom = 590.0
+level_number = "3"
 level_path = "res://levels/ch_02/level_03.json"
+button_texture = ExtResource("13_mygpg")
 chapter = 2
 chapter_scene = "uid://cp10u6gqax31"
 
-[node name="Label" type="Label" parent="TextureButton3" unique_id=636110460]
+[node name="TextureButton4" parent="." unique_id=1797392087 instance=ExtResource("10_wxj6b")]
 layout_mode = 0
-offset_left = 77.0
-offset_top = 61.0
-offset_right = 123.0
-offset_bottom = 130.0
-theme_override_fonts/font = ExtResource("3_ad3o4")
-theme_override_font_sizes/font_size = 50
-text = "3"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="TextureRect" type="TextureRect" parent="TextureButton3" unique_id=661249423]
-layout_mode = 0
-offset_left = 108.0
-offset_top = 93.0
-offset_right = 184.0
-offset_bottom = 169.0
-texture = ExtResource("12_xd0bo")
-expand_mode = 1
-
-[node name="TextureButton4" type="TextureButton" parent="." unique_id=1385720350]
-layout_mode = 0
-offset_left = 725.0
-offset_top = 170.0
-offset_right = 918.0
-offset_bottom = 363.0
-texture_normal = ExtResource("14_i5d1i")
-ignore_texture_size = true
-stretch_mode = 0
-script = ExtResource("11_xd0bo")
+offset_left = 728.0
+offset_top = 189.0
+offset_right = 921.0
+offset_bottom = 382.0
+level_number = "4"
 level_path = "res://levels/ch_02/level_04.json"
+button_texture = ExtResource("14_i5d1i")
 chapter = 2
 chapter_scene = "uid://cp10u6gqax31"
 
-[node name="Label" type="Label" parent="TextureButton4" unique_id=1056991005]
+[node name="TextureButton5" parent="." unique_id=1091884324 instance=ExtResource("10_wxj6b")]
 layout_mode = 0
-offset_left = 77.0
-offset_top = 61.0
-offset_right = 123.0
-offset_bottom = 130.0
-theme_override_fonts/font = ExtResource("3_ad3o4")
-theme_override_font_sizes/font_size = 50
-text = "4"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="TextureRect" type="TextureRect" parent="TextureButton4" unique_id=1071224626]
-layout_mode = 0
-offset_left = 122.0
-offset_top = 95.0
-offset_right = 198.0
-offset_bottom = 171.0
-texture = ExtResource("12_xd0bo")
-expand_mode = 1
-
-[node name="TextureButton5" type="TextureButton" parent="." unique_id=141871974]
-layout_mode = 0
-offset_left = 920.0
-offset_top = 326.0
-offset_right = 1113.0
-offset_bottom = 519.0
-texture_normal = ExtResource("10_wxj6b")
-ignore_texture_size = true
-stretch_mode = 0
-script = ExtResource("11_xd0bo")
+offset_left = 918.0
+offset_top = 307.0
+offset_right = 1111.0
+offset_bottom = 500.0
+level_number = "5"
 level_path = "res://levels/ch_02/level_05.json"
+button_texture = ExtResource("11_wxj6b")
 chapter = 2
 chapter_scene = "uid://cp10u6gqax31"
-
-[node name="Label" type="Label" parent="TextureButton5" unique_id=695489798]
-layout_mode = 0
-offset_left = 77.0
-offset_top = 61.0
-offset_right = 123.0
-offset_bottom = 130.0
-theme_override_fonts/font = ExtResource("3_ad3o4")
-theme_override_font_sizes/font_size = 50
-text = "5"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="TextureRect" type="TextureRect" parent="TextureButton5" unique_id=1421598349]
-layout_mode = 0
-offset_left = 111.0
-offset_top = 89.0
-offset_right = 187.0
-offset_bottom = 165.0
-texture = ExtResource("12_xd0bo")
-expand_mode = 1
 
 [connection signal="pressed" from="HBoxContainer/MarginContainer/VBoxContainer/PrevButton" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="HBoxContainer/MarginContainer2/VBoxContainer/NextButton" to="." method="_on_button_pressed_2"]

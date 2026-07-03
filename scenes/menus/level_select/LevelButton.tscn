@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://eun7c678beyw"]
+
+[ext_resource type="Texture2D" uid="uid://cm6pf4ymekxfq" path="res://assets/ui/level_select/lvl_ch1_var1.png" id="1_fd47w"]
+[ext_resource type="Script" uid="uid://bojvvskyu3eni" path="res://scripts/menus/level_select/level_button.gd" id="2_awlw7"]
+[ext_resource type="FontFile" uid="uid://d2t7v7bvos2no" path="res://assets/fonts/Amaranth-Regular.ttf" id="3_fsjyr"]
+[ext_resource type="Texture2D" uid="uid://6e5vitjpuv3l" path="res://assets/ui/level_select/check.png" id="4_bnadg"]
+
+[node name="LevelButton" type="TextureButton" unique_id=261544285]
+offset_left = 196.0
+offset_top = 190.0
+offset_right = 389.0
+offset_bottom = 383.0
+texture_normal = ExtResource("1_fd47w")
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("2_awlw7")
+level_path = "res://levels/ch_01/level_01.json"
+chapter_scene = "uid://c4kf2yol6ba8k"
+
+[node name="LevelNumber" type="Label" parent="." unique_id=449980334]
+unique_name_in_owner = true
+layout_mode = 1
+offset_left = 76.0
+offset_top = 59.0
+offset_right = 122.0
+offset_bottom = 128.0
+theme_override_fonts/font = ExtResource("3_fsjyr")
+theme_override_font_sizes/font_size = 50
+text = "1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Checkmark" type="TextureRect" parent="." unique_id=1959361623]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -76.0
+offset_top = -76.0
+grow_horizontal = 0
+grow_vertical = 0
+texture = ExtResource("4_bnadg")
+expand_mode = 1
