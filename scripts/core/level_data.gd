@@ -26,10 +26,7 @@ var hotspots: Array[Vector2i] = []
 
 var star_thresholds: Array[int] = []
 
-var dialogue: Dictionary = {
-	"positions": {},
-	"lines": []
-}
+var dialogue: Dictionary = {}
 
 
 func _init(data: Dictionary) -> void:
@@ -53,10 +50,7 @@ func _init(data: Dictionary) -> void:
 
 	star_thresholds.assign(data.get("star_thresholds", []))
 
-	dialogue = data.get("dialogue", {
-		"positions": {},
-		"lines": []
-	})
+	dialogue = data.get("dialogue", {})
 
 
 static func parse_cell(cell: Array) -> Vector2i:

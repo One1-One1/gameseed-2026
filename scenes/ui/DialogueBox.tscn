@@ -5,6 +5,7 @@
 [ext_resource type="FontFile" uid="uid://d2t7v7bvos2no" path="res://assets/fonts/Amaranth-Regular.ttf" id="3_bjuha"]
 
 [node name="DialogueBox" type="CanvasLayer" unique_id=59542566]
+visible = false
 script = ExtResource("1_ggoq5")
 
 [node name="Panel" type="Panel" parent="." unique_id=435320583]

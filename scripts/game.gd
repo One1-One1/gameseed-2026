@@ -38,6 +38,7 @@ func _ready() -> void:
 	grid.grid_ready.emit()
 
 	var size = grid.size * 128
+	
 	grid_background.size = Vector2(size, size)
 	grid_background.position = Vector2(0, 0)
 

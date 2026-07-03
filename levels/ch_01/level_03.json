@@ -28,8 +28,5 @@
   "portals": [],
   "hotspots": [],
   "star_thresholds": [5, 3],
-  "dialogue": {
-    "positions": {},
-    "lines": []
-  }
+  "dialogue": {}
 }
