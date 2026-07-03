@@ -9,6 +9,9 @@
 [ext_resource type="Texture2D" uid="uid://bci4ig3sck0yy" path="res://assets/ui/buttons/bt_prev_hover.png" id="5_8ipxd"]
 [ext_resource type="Texture2D" uid="uid://klytpe2vmavn" path="res://assets/ui/buttons/bt_next_click.png" id="5_so8tx"]
 [ext_resource type="Texture2D" uid="uid://bd4wu7r1ucion" path="res://assets/ui/buttons/bt_next_hover.png" id="6_uksvt"]
+[ext_resource type="Texture2D" uid="uid://cm6pf4ymekxfq" path="res://assets/ui/level_select/lvl_ch1_var1.png" id="10_wrj7j"]
+[ext_resource type="Texture2D" uid="uid://divrknfsvf7bc" path="res://assets/ui/level_select/lvl_ch1_var2.png" id="11_16aft"]
+[ext_resource type="Script" uid="uid://bojvvskyu3eni" path="res://scripts/menus/level_select/level_button.gd" id="11_uiey4"]
 
 [node name="LevelSelect" type="Control" unique_id=1776622312]
 layout_mode = 3
@@ -73,14 +76,6 @@ theme_override_font_sizes/font_size = 40
 text = "Chapter 1: Asteroid Alley"
 horizontal_alignment = 1
 
-[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/CenterContainer" unique_id=7818737]
-layout_mode = 2
-size_flags_vertical = 3
-
-[node name="LevelContainer" type="HBoxContainer" parent="HBoxContainer/CenterContainer/VBoxContainer" unique_id=676542738]
-layout_mode = 2
-size_flags_horizontal = 4
-
 [node name="MarginContainer2" type="MarginContainer" parent="HBoxContainer" unique_id=97117711]
 layout_mode = 2
 theme_override_constants/margin_right = 40
@@ -97,6 +92,106 @@ texture_pressed = ExtResource("5_so8tx")
 texture_hover = ExtResource("6_uksvt")
 ignore_texture_size = true
 stretch_mode = 5
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=826690152]
+layout_mode = 0
+offset_left = 196.0
+offset_top = 190.0
+offset_right = 389.0
+offset_bottom = 383.0
+texture_normal = ExtResource("10_wrj7j")
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("11_uiey4")
+level_path = "res://levels/ch_01/level_01.json"
+chapter_scene = "uid://c4kf2yol6ba8k"
+
+[node name="Label" type="Label" parent="TextureButton" unique_id=2059073029]
+layout_mode = 1
+offset_left = 76.0
+offset_top = 59.0
+offset_right = 122.0
+offset_bottom = 128.0
+theme_override_fonts/font = ExtResource("3_onvbs")
+theme_override_font_sizes/font_size = 50
+text = "1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureButton2" type="TextureButton" parent="." unique_id=424267470]
+layout_mode = 0
+offset_left = 440.0
+offset_top = 371.0
+offset_right = 633.0
+offset_bottom = 564.0
+texture_normal = ExtResource("11_16aft")
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("11_uiey4")
+level_path = "res://levels/ch_01/level_02.json"
+chapter_scene = "uid://c4kf2yol6ba8k"
+
+[node name="Label" type="Label" parent="TextureButton2" unique_id=213607807]
+layout_mode = 0
+offset_left = 77.0
+offset_top = 61.0
+offset_right = 123.0
+offset_bottom = 130.0
+theme_override_fonts/font = ExtResource("3_onvbs")
+theme_override_font_sizes/font_size = 50
+text = "2"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureButton3" type="TextureButton" parent="." unique_id=398576411]
+layout_mode = 0
+offset_left = 643.0
+offset_top = 144.0
+offset_right = 836.0
+offset_bottom = 337.0
+texture_normal = ExtResource("11_16aft")
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("11_uiey4")
+level_path = "res://levels/ch_01/level_03.json"
+chapter_scene = "uid://c4kf2yol6ba8k"
+
+[node name="Label" type="Label" parent="TextureButton3" unique_id=616634091]
+layout_mode = 0
+offset_left = 77.0
+offset_top = 61.0
+offset_right = 123.0
+offset_bottom = 130.0
+theme_override_fonts/font = ExtResource("3_onvbs")
+theme_override_font_sizes/font_size = 50
+text = "3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureButton4" type="TextureButton" parent="." unique_id=1809575191]
+layout_mode = 0
+offset_left = 870.0
+offset_top = 299.0
+offset_right = 1063.0
+offset_bottom = 492.0
+texture_normal = ExtResource("11_16aft")
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("11_uiey4")
+level_path = "res://levels/ch_01/level_04.json"
+chapter_scene = "uid://c4kf2yol6ba8k"
+
+[node name="Label" type="Label" parent="TextureButton4" unique_id=787050483]
+layout_mode = 0
+offset_left = 77.0
+offset_top = 61.0
+offset_right = 123.0
+offset_bottom = 130.0
+theme_override_fonts/font = ExtResource("3_onvbs")
+theme_override_font_sizes/font_size = 50
+text = "4"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [connection signal="pressed" from="HBoxContainer/MarginContainer/VBoxContainer/PrevButton" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="HBoxContainer/MarginContainer2/VBoxContainer/NextButton" to="." method="_on_button_pressed_2"]
