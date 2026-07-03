@@ -6,7 +6,9 @@
 script = ExtResource("1_82yfp")
 
 [node name="SFXPlayer" type="AudioStreamPlayer" parent="." unique_id=589912892]
+bus = &"SFX"
 
 [node name="UIPlayer" type="AudioStreamPlayer" parent="." unique_id=549576959]
 
 [node name="BGMPlayer" type="AudioStreamPlayer" parent="." unique_id=225073399]
+bus = &"BGM"

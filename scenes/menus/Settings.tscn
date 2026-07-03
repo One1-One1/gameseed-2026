@@ -1,0 +1,91 @@
+[gd_scene format=3 uid="uid://dowft0hnp3pcg"]
+
+[ext_resource type="Script" uid="uid://5wvi8clfrt67" path="res://scripts/menus/settings.gd" id="1_ep3y0"]
+[ext_resource type="FontFile" uid="uid://d2t7v7bvos2no" path="res://assets/fonts/Amaranth-Regular.ttf" id="2_1yi0m"]
+
+[node name="MainMenu" type="Control" unique_id=1615577758]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ep3y0")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1110936492]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.07058824, 0.039215688, 0.19607843, 1)
+
+[node name="Panel" type="Panel" parent="." unique_id=2139078900]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="GridContainer" type="GridContainer" parent="Panel" unique_id=65795164]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -219.0
+offset_top = 139.0
+offset_right = 219.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/h_separation = 64
+theme_override_constants/v_separation = 32
+columns = 2
+
+[node name="Label" type="Label" parent="Panel/GridContainer" unique_id=1357260078]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_1yi0m")
+theme_override_font_sizes/font_size = 32
+text = "Master Volume"
+
+[node name="MasterVolumeSlider" type="HSlider" parent="Panel/GridContainer" unique_id=572734953]
+custom_minimum_size = Vector2(256, 0)
+layout_mode = 2
+max_value = 1.0
+step = 0.01
+
+[node name="Label2" type="Label" parent="Panel/GridContainer" unique_id=1641546872]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_1yi0m")
+theme_override_font_sizes/font_size = 32
+text = "BGM Volume"
+
+[node name="BGMVolumeSlider" type="HSlider" parent="Panel/GridContainer" unique_id=161489346]
+custom_minimum_size = Vector2(256, 0)
+layout_mode = 2
+max_value = 1.0
+step = 0.01
+
+[node name="Label3" type="Label" parent="Panel/GridContainer" unique_id=1231210995]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_1yi0m")
+theme_override_font_sizes/font_size = 32
+text = "SFX Volume"
+
+[node name="SFXVolumeSlider" type="HSlider" parent="Panel/GridContainer" unique_id=2057086223]
+custom_minimum_size = Vector2(256, 0)
+layout_mode = 2
+max_value = 1.0
+step = 0.01
+
+[node name="Button" type="Button" parent="Panel/GridContainer" unique_id=385087490]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Back"
+
+[connection signal="value_changed" from="Panel/GridContainer/MasterVolumeSlider" to="." method="_on_master_volume_slider_value_changed"]
+[connection signal="value_changed" from="Panel/GridContainer/BGMVolumeSlider" to="." method="_on_bgm_volume_slider_value_changed"]
+[connection signal="value_changed" from="Panel/GridContainer/SFXVolumeSlider" to="." method="_on_sfx_volume_slider_value_changed"]
+[connection signal="pressed" from="Panel/GridContainer/Button" to="." method="_on_button_pressed"]

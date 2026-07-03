@@ -82,3 +82,18 @@ func play_bgm(track: BGM) -> void:
 
 func stop_bgm() -> void:
 	bgm_player.stop()
+
+
+func set_master_volume(volume: float) -> void:
+	var bus = AudioServer.get_bus_index("Master")
+	AudioServer.set_bus_volume_db(bus, linear_to_db(volume))
+
+
+func set_bgm_volume(volume: float) -> void:
+	var bus = AudioServer.get_bus_index("BGM")
+	AudioServer.set_bus_volume_db(bus, linear_to_db(volume))
+
+
+func set_sfx_volume(volume: float) -> void:
+	var bus = AudioServer.get_bus_index("SFX")
+	AudioServer.set_bus_volume_db(bus, linear_to_db(volume))

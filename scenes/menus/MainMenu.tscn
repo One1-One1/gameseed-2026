@@ -45,6 +45,13 @@ theme_override_fonts/font = ExtResource("2_bqojv")
 theme_override_font_sizes/font_size = 20
 text = "Play"
 
+[node name="Button3" type="Button" parent="CenterContainer/VBoxContainer" unique_id=982858101]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("2_bqojv")
+theme_override_font_sizes/font_size = 20
+text = "Settings"
+
 [node name="Button2" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1240392324]
 layout_mode = 2
 size_flags_horizontal = 4
@@ -53,4 +60,5 @@ theme_override_font_sizes/font_size = 20
 text = "Quit"
 
 [connection signal="pressed" from="CenterContainer/VBoxContainer/Button" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/Button3" to="." method="_on_settings_button_pressed"]
 [connection signal="pressed" from="CenterContainer/VBoxContainer/Button2" to="." method="_on_quit_button_pressed"]
