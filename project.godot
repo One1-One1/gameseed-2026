@@ -15,9 +15,14 @@ run/main_scene="uid://bll3woetjhrlk"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://assets/sprites/entities/pirate.svg"
 
+[audio]
+
+buses/default_bus_layout="uid://d0qtp5gxn1sw2"
+
 [autoload]
 
 AudioManager="*uid://c20p5n2oewq7c"
+Transition="*uid://bgywi1cgrw33f"
 
 [display]
 

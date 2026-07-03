@@ -32,7 +32,7 @@ func _pressed() -> void:
 	Game.current_chapter = chapter
 	Game.current_chapter_scene = chapter_scene
 
-	get_tree().change_scene_to_file("res://scenes/levels/Game.tscn")
+	await Transition.change_scene("res://scenes/levels/Game.tscn")
 
 
 func update_stars() -> void:

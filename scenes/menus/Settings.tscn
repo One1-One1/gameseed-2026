@@ -35,9 +35,10 @@ anchors_preset = 13
 anchor_left = 0.5
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -219.0
-offset_top = 139.0
-offset_right = 219.0
+offset_left = -266.0
+offset_top = 167.0
+offset_right = 258.0
+offset_bottom = -202.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/h_separation = 64
@@ -86,6 +87,8 @@ step = 0.01
 [node name="Button" type="Button" parent="Panel/GridContainer" unique_id=385087490]
 layout_mode = 2
 size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("2_1yi0m")
+theme_override_font_sizes/font_size = 32
 text = "Back"
 
 [connection signal="value_changed" from="Panel/GridContainer/MasterVolumeSlider" to="." method="_on_master_volume_slider_value_changed"]

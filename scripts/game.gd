@@ -92,4 +92,4 @@ func _on_retry_pressed() -> void:
 
 
 func _on_back_pressed() -> void:
-	get_tree().change_scene_to_file(current_chapter_scene)
+	await Transition.change_scene(current_chapter_scene)

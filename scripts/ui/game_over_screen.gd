@@ -1,8 +1,8 @@
 extends Control
 
 func _on_button_pressed() -> void:
-	get_tree().change_scene_to_file("res://scenes/levels/Game.tscn")
+	await Transition.change_scene("res://scenes/levels/Game.tscn")
 
 
 func _on_button_pressed_2() -> void:
-	get_tree().change_scene_to_file(Game.current_chapter_scene)
+	await Transition.change_scene(Game.current_chapter_scene)

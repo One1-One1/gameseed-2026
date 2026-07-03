@@ -105,7 +105,7 @@ func update_stopwatch(moves: int, maximum: int) -> void:
 
 
 func _on_back_pressed():
-	get_tree().change_scene_to_file(Game.current_chapter_scene)
+	await Transition.change_scene(Game.current_chapter_scene)
 
 
 func _on_retry_pressed():

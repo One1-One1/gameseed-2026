@@ -6,7 +6,7 @@ func _ready() -> void:
 
 
 func _on_play_button_pressed() -> void:
-	get_tree().change_scene_to_file("res://scenes/menus/level_select/Chapter1.tscn")
+	await Transition.change_scene("res://scenes/menus/level_select/Chapter1.tscn")
 
 
 func _on_settings_button_pressed() -> void:
