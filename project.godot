@@ -13,7 +13,6 @@ config_version=5
 config/name="gameseed-2026"
 run/main_scene="uid://bll3woetjhrlk"
 config/features=PackedStringArray("4.6", "Forward Plus")
-config/icon="res://assets/sprites/entities/pirate.svg"
 
 [audio]
 

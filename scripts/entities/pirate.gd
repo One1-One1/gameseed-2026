@@ -3,6 +3,7 @@ extends Node2D
 
 @onready var grid: TileMapLayer = get_parent()
 @onready var sfx_found := $"SFX_Found"
+@onready var sprite := $"Sprite2D"
 
 const MOVE_SPEED := 1000.0
 
@@ -64,7 +65,25 @@ func step(player_cell: Vector2i) -> void:
 	if path.size() < 2:
 		return
 
-	cell = Vector2i(path[1])
+	var next_cell := Vector2i(path[1])
+	var dir := next_cell - cell
+
+	match dir:
+		Vector2i.LEFT:
+			sprite.rotation_degrees = 0
+			sprite.flip_h = false
+		Vector2i.UP:
+			sprite.rotation_degrees = 90
+			sprite.flip_h = false
+		Vector2i.RIGHT:
+			sprite.rotation_degrees = 0
+			sprite.flip_h = true
+		Vector2i.DOWN:
+			sprite.rotation_degrees = 90
+			sprite.flip_h = true
+
+
+	cell = next_cell
 	var target_pos = grid.map_to_local(cell)
 	var duration = position.distance_to(target_pos) / MOVE_SPEED
 
@@ -74,6 +93,7 @@ func step(player_cell: Vector2i) -> void:
 		target_pos,
 		duration
 	)
+	
 
 	for a in get_tree().get_nodes_in_group("asteroids"):
 		if a.get_next_cell() == cell:
