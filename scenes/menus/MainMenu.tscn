@@ -2,6 +2,12 @@
 
 [ext_resource type="Script" uid="uid://7sbkhhgf04xk" path="res://scripts/menus/main_menu.gd" id="1_yqorp"]
 [ext_resource type="FontFile" uid="uid://d2t7v7bvos2no" path="res://assets/fonts/Amaranth-Regular.ttf" id="2_bqojv"]
+[ext_resource type="Texture2D" uid="uid://clfltvm1s2y0u" path="res://assets/ui/menus/bg.png" id="2_ldf1p"]
+[ext_resource type="Script" uid="uid://dywclm5k0vi4g" path="res://scripts/menus/animate_bg.gd" id="3_147xw"]
+[ext_resource type="Texture2D" uid="uid://valce1y8i3a0" path="res://assets/ui/menus/cahyo_ship.png" id="3_cty7a"]
+[ext_resource type="Texture2D" uid="uid://bo1ffcweoop8v" path="res://assets/ui/menus/ship_trail.png" id="4_147xw"]
+[ext_resource type="Texture2D" uid="uid://b5kj51u7w448v" path="res://assets/ui/menus/boxes.png" id="5_41ciy"]
+[ext_resource type="Texture2D" uid="uid://gtghoy3pbt2q" path="res://assets/ui/menus/logo.png" id="7_41ciy"]
 
 [node name="MainMenu" type="Control" unique_id=1615577758]
 layout_mode = 3
@@ -12,53 +18,89 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_yqorp")
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=1110936492]
+[node name="SpaceBG" type="TextureRect" parent="." unique_id=1750477151]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0.07058824, 0.039215688, 0.19607843, 1)
+texture = ExtResource("2_ldf1p")
 
-[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1714698281]
+[node name="Trail" type="TextureRect" parent="." unique_id=590663099]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+texture = ExtResource("4_147xw")
+script = ExtResource("3_147xw")
+amplitude = 3.0
+speed = 2.5
+phase_offset = 1.0
 
-[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=1989131458]
-layout_mode = 2
+[node name="Cahyo" type="TextureRect" parent="." unique_id=1088139684]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_cty7a")
+script = ExtResource("3_147xw")
+amplitude = 6.0
+speed = 2.5
 
-[node name="Label" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1250402074]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("2_bqojv")
-theme_override_font_sizes/font_size = 40
-text = "INTERSTELLAR OJOL"
+[node name="Boxes" type="TextureRect" parent="." unique_id=748584965]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5_41ciy")
+script = ExtResource("3_147xw")
+speed = 1.5
+phase_offset = 3.0
 
-[node name="Button" type="Button" parent="CenterContainer/VBoxContainer" unique_id=164456067]
+[node name="Logo" type="TextureRect" parent="." unique_id=343962835]
+layout_mode = 0
+offset_left = 70.0
+offset_top = 92.0
+offset_right = 685.96344
+offset_bottom = 486.0
+texture = ExtResource("7_41ciy")
+expand_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1989131458]
+layout_mode = 0
+offset_left = 324.0
+offset_top = 397.0
+offset_right = 442.0
+offset_bottom = 549.0
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=164456067]
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_fonts/font = ExtResource("2_bqojv")
-theme_override_font_sizes/font_size = 20
+theme_override_font_sizes/font_size = 24
 text = "Play"
 
-[node name="Button3" type="Button" parent="CenterContainer/VBoxContainer" unique_id=982858101]
+[node name="Button3" type="Button" parent="VBoxContainer" unique_id=982858101]
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_fonts/font = ExtResource("2_bqojv")
-theme_override_font_sizes/font_size = 20
+theme_override_font_sizes/font_size = 24
 text = "Settings"
 
-[node name="Button2" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1240392324]
+[node name="Button2" type="Button" parent="VBoxContainer" unique_id=1240392324]
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_fonts/font = ExtResource("2_bqojv")
-theme_override_font_sizes/font_size = 20
+theme_override_font_sizes/font_size = 24
 text = "Quit"
 
-[connection signal="pressed" from="CenterContainer/VBoxContainer/Button" to="." method="_on_play_button_pressed"]
-[connection signal="pressed" from="CenterContainer/VBoxContainer/Button3" to="." method="_on_settings_button_pressed"]
-[connection signal="pressed" from="CenterContainer/VBoxContainer/Button2" to="." method="_on_quit_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button3" to="." method="_on_settings_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button2" to="." method="_on_quit_button_pressed"]
