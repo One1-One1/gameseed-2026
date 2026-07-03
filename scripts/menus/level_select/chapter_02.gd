@@ -21,3 +21,7 @@ func _on_button_pressed() -> void:
 
 func _on_button_pressed_2() -> void:
 	pass
+
+
+func _on_main_menu_button_pressed() -> void:
+	await Transition.change_scene("res://scenes/menus/MainMenu.tscn")

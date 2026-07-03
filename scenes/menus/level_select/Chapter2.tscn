@@ -14,6 +14,9 @@
 [ext_resource type="Texture2D" uid="uid://btfe20tj4cb0d" path="res://assets/ui/level_select/lvl_ch2_var2.png" id="12_1gr86"]
 [ext_resource type="Texture2D" uid="uid://bmqif7rtr6wn8" path="res://assets/ui/level_select/lvl_ch2_var3.png" id="13_mygpg"]
 [ext_resource type="Texture2D" uid="uid://dw7lcedcg1351" path="res://assets/ui/level_select/lvl_ch2_var4.png" id="14_i5d1i"]
+[ext_resource type="Texture2D" uid="uid://oyqt04nfwgei" path="res://assets/ui/buttons/bt_home.png" id="15_mygpg"]
+[ext_resource type="Texture2D" uid="uid://slypoumjq0oo" path="res://assets/ui/buttons/bt_home_click.png" id="16_i5d1i"]
+[ext_resource type="Texture2D" uid="uid://h1wotwf0a07s" path="res://assets/ui/buttons/bt_home_hover.png" id="17_atjl7"]
 
 [node name="LevelSelect" type="Control" unique_id=1237394159]
 layout_mode = 3
@@ -156,5 +159,18 @@ button_texture = ExtResource("11_wxj6b")
 chapter = 2
 chapter_scene = "uid://cp10u6gqax31"
 
+[node name="MainMenuButton" type="TextureButton" parent="." unique_id=1428871633]
+layout_mode = 0
+offset_left = 50.0
+offset_top = 50.0
+offset_right = 106.0
+offset_bottom = 106.0
+texture_normal = ExtResource("15_mygpg")
+texture_pressed = ExtResource("16_i5d1i")
+texture_hover = ExtResource("17_atjl7")
+ignore_texture_size = true
+stretch_mode = 0
+
 [connection signal="pressed" from="HBoxContainer/MarginContainer/VBoxContainer/PrevButton" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="HBoxContainer/MarginContainer2/VBoxContainer/NextButton" to="." method="_on_button_pressed_2"]
+[connection signal="pressed" from="MainMenuButton" to="." method="_on_main_menu_button_pressed"]
