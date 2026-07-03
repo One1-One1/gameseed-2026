@@ -13,8 +13,10 @@
 [ext_resource type="Texture2D" uid="uid://dauc7xn0ns4e8" path="res://assets/hud/clock_number.png" id="5_gkiic"]
 [ext_resource type="Texture2D" uid="uid://2kncluy8qkwy" path="res://assets/ui/buttons/retry.png" id="5_o8jf8"]
 [ext_resource type="Texture2D" uid="uid://bexq8s8q1c46u" path="res://assets/ui/buttons/exit_hover.png" id="6_ebq0u"]
+[ext_resource type="Texture2D" uid="uid://bp7ga0k51ya2u" path="res://assets/hud/bar_fragile.png" id="8_33kpn"]
 [ext_resource type="Texture2D" uid="uid://b8uln8ysxxxrn" path="res://assets/ui/buttons/retry_click.png" id="8_p8r62"]
 [ext_resource type="Texture2D" uid="uid://crk30jydicne3" path="res://assets/ui/buttons/retry_hover.png" id="9_4gpf0"]
+[ext_resource type="Texture2D" uid="uid://bjjtf15dktaiv" path="res://assets/hud/bar_fragile_base.png" id="9_b2u2u"]
 
 [node name="LevelUI" type="CanvasLayer" unique_id=792363502]
 
@@ -48,7 +50,6 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_right = 7.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/margin_left = 32
@@ -65,7 +66,7 @@ layout_mode = 2
 
 [node name="StopWatch" type="TextureProgressBar" parent="HUD/LeftPanel/MarginContainer/VBoxContainer/StopWatchContainer" unique_id=824797435]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(0, 213)
+custom_minimum_size = Vector2(0, 206)
 layout_mode = 2
 fill_mode = 5
 nine_patch_stretch = true
@@ -97,37 +98,6 @@ text = "15"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="StarRequirements" type="VBoxContainer" parent="HUD/LeftPanel/MarginContainer/VBoxContainer" unique_id=414007319]
-layout_mode = 2
-size_flags_vertical = 6
-
-[node name="Label" type="Label" parent="HUD/LeftPanel/MarginContainer/VBoxContainer/StarRequirements" unique_id=1987350861]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("2_8avov")
-theme_override_font_sizes/font_size = 20
-text = "Star Objectives"
-
-[node name="ThreeStarLabel" type="Label" parent="HUD/LeftPanel/MarginContainer/VBoxContainer/StarRequirements" unique_id=593039583]
-unique_name_in_owner = true
-layout_mode = 2
-theme_override_fonts/font = ExtResource("2_8avov")
-theme_override_font_sizes/font_size = 20
-text = "✅ Moves left ≥"
-
-[node name="TwoStarLabel" type="Label" parent="HUD/LeftPanel/MarginContainer/VBoxContainer/StarRequirements" unique_id=1822752938]
-unique_name_in_owner = true
-layout_mode = 2
-theme_override_fonts/font = ExtResource("2_8avov")
-theme_override_font_sizes/font_size = 20
-text = "✅ Moves left ≥"
-
-[node name="OneStarLabel" type="Label" parent="HUD/LeftPanel/MarginContainer/VBoxContainer/StarRequirements" unique_id=1059249346]
-unique_name_in_owner = true
-layout_mode = 2
-theme_override_fonts/font = ExtResource("2_8avov")
-theme_override_font_sizes/font_size = 20
-text = "✅ Get to the end"
-
 [node name="ParcelContainer" type="VBoxContainer" parent="HUD/LeftPanel/MarginContainer/VBoxContainer" unique_id=1636362023]
 layout_mode = 2
 size_flags_vertical = 10
@@ -137,6 +107,14 @@ unique_name_in_owner = true
 layout_mode = 2
 texture = ExtResource("2_ndsgl")
 expand_mode = 4
+
+[node name="FragileProgressBar" type="TextureProgressBar" parent="HUD/LeftPanel/MarginContainer/VBoxContainer/ParcelContainer" unique_id=167617282]
+unique_name_in_owner = true
+layout_mode = 2
+max_value = 4.0
+step = 0.0
+texture_under = ExtResource("9_b2u2u")
+texture_progress = ExtResource("8_33kpn")
 
 [node name="ParcelStatus" type="Label" parent="HUD/LeftPanel/MarginContainer/VBoxContainer/ParcelContainer" unique_id=1592924229]
 unique_name_in_owner = true
@@ -200,6 +178,37 @@ texture_pressed = ExtResource("8_p8r62")
 texture_hover = ExtResource("9_4gpf0")
 ignore_texture_size = true
 stretch_mode = 0
+
+[node name="StarRequirements" type="VBoxContainer" parent="HUD/RightPanel/MarginContainer/VBoxContainer" unique_id=414007319]
+layout_mode = 2
+size_flags_vertical = 6
+
+[node name="Label" type="Label" parent="HUD/RightPanel/MarginContainer/VBoxContainer/StarRequirements" unique_id=1987350861]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_8avov")
+theme_override_font_sizes/font_size = 20
+text = "Star Objectives"
+
+[node name="ThreeStarLabel" type="Label" parent="HUD/RightPanel/MarginContainer/VBoxContainer/StarRequirements" unique_id=593039583]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_8avov")
+theme_override_font_sizes/font_size = 20
+text = "⭐ Moves left ≥"
+
+[node name="TwoStarLabel" type="Label" parent="HUD/RightPanel/MarginContainer/VBoxContainer/StarRequirements" unique_id=1822752938]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_8avov")
+theme_override_font_sizes/font_size = 20
+text = "⭐ Moves left ≥"
+
+[node name="OneStarLabel" type="Label" parent="HUD/RightPanel/MarginContainer/VBoxContainer/StarRequirements" unique_id=1059249346]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_8avov")
+theme_override_font_sizes/font_size = 20
+text = "⭐ Get to the end"
 
 [node name="VBoxContainer" type="VBoxContainer" parent="HUD/RightPanel/MarginContainer/VBoxContainer" unique_id=1508822734]
 layout_mode = 2

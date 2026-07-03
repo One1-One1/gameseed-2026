@@ -32,6 +32,7 @@ var parcel_type := Parcel.Type.NORMAL :
 		parcel_type = value
 		parcel_type_changed.emit(value)
 
+var max_fragile_dashes := 4
 var fragile_dashes := 4 :
 	set(value):
 		fragile_dashes = value

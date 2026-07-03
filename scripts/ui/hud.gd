@@ -6,6 +6,7 @@ extends Control
 @onready var parcel_image: TextureRect = %ParcelImage
 @onready var player_image: TextureRect = %PlayerImage
 
+@onready var fragile_bar: TextureProgressBar = %FragileProgressBar
 @onready var stopwatch: TextureProgressBar = %StopWatch
 @onready var clockhand: Sprite2D = %ClockHand
 
@@ -54,11 +55,17 @@ func update_parcel_status(player: Player) -> void:
 	match player.parcel_type:
 		Parcel.Type.NORMAL:
 			parcel_status_label.text = ""
+			fragile_bar.visible = false
 
 		Parcel.Type.FRAGILE:
-			parcel_status_label.text = "%d dashes left" % player.fragile_dashes
-
+			parcel_status_label.text = "FRAGILE: %d dashes left" % player.fragile_dashes
+			fragile_bar.max_value = player.max_fragile_dashes
+			fragile_bar.visible = true
+			var tween = create_tween()
+			tween.tween_property(fragile_bar, "value", player.fragile_dashes, 0.2)
+			
 		Parcel.Type.FLAMMABLE:
+			fragile_bar.visible = false
 			if player.is_burning:
 				parcel_status_label.text = "BURNING! %d turns left" % (4 - player.burn_turns)
 			else:
@@ -87,7 +94,7 @@ func update_star_requirements(moves_left: int, level: LevelData) -> void:
 
 func update_requirement(label: Label, possible: bool, threshold: int) -> void:
 	if possible:
-		label.text = "✅ Moves left ≥ %d" % threshold
+		label.text = "⭐ Moves left ≥ %d" % threshold
 		label.modulate = Color.WHITE
 	else:
 		label.text = "❌ Moves left ≥ %d" % threshold
