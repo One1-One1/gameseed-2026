@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://bojvvskyu3eni" path="res://scripts/menus/level_select/level_button.gd" id="2_awlw7"]
 [ext_resource type="FontFile" uid="uid://d2t7v7bvos2no" path="res://assets/fonts/Amaranth-Regular.ttf" id="3_fsjyr"]
 [ext_resource type="Texture2D" uid="uid://6e5vitjpuv3l" path="res://assets/ui/level_select/check.png" id="4_bnadg"]
+[ext_resource type="Texture2D" uid="uid://dy33ndqf2y2vj" path="res://assets/ui/star_empty.png" id="5_8vat2"]
 
 [node name="LevelButton" type="TextureButton" unique_id=261544285]
 offset_left = 196.0
@@ -33,14 +34,43 @@ vertical_alignment = 1
 [node name="Checkmark" type="TextureRect" parent="." unique_id=1959361623]
 unique_name_in_owner = true
 layout_mode = 1
-anchors_preset = 3
+anchors_preset = 1
 anchor_left = 1.0
-anchor_top = 1.0
 anchor_right = 1.0
-anchor_bottom = 1.0
 offset_left = -76.0
-offset_top = -76.0
+offset_bottom = 76.0
 grow_horizontal = 0
-grow_vertical = 0
 texture = ExtResource("4_bnadg")
 expand_mode = 1
+
+[node name="Stars" type="HBoxContainer" parent="." unique_id=1304668269]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -60.5
+offset_top = -35.0
+offset_right = 60.5
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 8
+
+[node name="Star1" type="TextureRect" parent="Stars" unique_id=544019047]
+unique_name_in_owner = true
+layout_mode = 2
+texture = ExtResource("5_8vat2")
+expand_mode = 2
+
+[node name="Star2" type="TextureRect" parent="Stars" unique_id=872773147]
+unique_name_in_owner = true
+layout_mode = 2
+texture = ExtResource("5_8vat2")
+expand_mode = 2
+
+[node name="Star3" type="TextureRect" parent="Stars" unique_id=242575968]
+unique_name_in_owner = true
+layout_mode = 2
+texture = ExtResource("5_8vat2")
+expand_mode = 2
