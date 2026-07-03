@@ -13,7 +13,12 @@ enum SFX {
 	PIRATE_NOTICE,
 }
 
-@onready var music_player: AudioStreamPlayer = $BGMPlayer
+enum BGM {
+	MAIN_MENU,
+	GAME,
+}
+
+@onready var bgm_player: AudioStreamPlayer = $BGMPlayer
 @onready var ui_player: AudioStreamPlayer = $UIPlayer
 @onready var sfx_player: AudioStreamPlayer = $SFXPlayer
 
@@ -28,6 +33,11 @@ const SFX_SOUNDS: Dictionary = {
 	SFX.TALK: preload("res://assets/sfx/ui/talk.mp3"),
 	SFX.DIE: preload("res://assets/sfx/player/death.mp3"),
 	SFX.PIRATE_NOTICE: preload("res://assets/sfx/entities/pirate_notice.mp3"),
+}
+
+const BGM_SOUNDS: Dictionary = {
+	BGM.MAIN_MENU: preload("res://assets/bgm/main_menu.mp3"),
+	BGM.GAME: preload("res://assets/bgm/game.mp3"),
 }
 
 
@@ -56,3 +66,19 @@ func play_sfx(sound: SFX) -> void:
 	else:
 		playback.play_stream(stream)
 
+
+func play_bgm(track: BGM) -> void:
+	var stream: AudioStream = BGM_SOUNDS.get(track)
+
+	if stream == null:
+		return
+
+	if bgm_player.stream == stream and bgm_player.playing:
+		return
+
+	bgm_player.stream = stream
+	bgm_player.play()
+
+
+func stop_bgm() -> void:
+	bgm_player.stop()

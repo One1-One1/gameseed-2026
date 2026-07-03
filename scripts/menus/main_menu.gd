@@ -1,6 +1,7 @@
 extends Control
 
 func _ready() -> void:
+	AudioManager.play_bgm(AudioManager.BGM.MAIN_MENU)
 	SaveData.load()
 
 

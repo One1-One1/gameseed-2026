@@ -8,6 +8,10 @@ const LEVELS = [
 ]
 
 
+func _ready() -> void:
+	AudioManager.play_bgm(AudioManager.BGM.MAIN_MENU)
+
+
 func _on_button_pressed() -> void:
 	pass
 

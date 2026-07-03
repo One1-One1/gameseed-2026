@@ -52,6 +52,7 @@ func _ready() -> void:
 	right_panel.color = color
 
 	camera.setup_camera(grid.size)
+	AudioManager.play_bgm(AudioManager.BGM.GAME)
 	
 	player.set_process_unhandled_input(false)
 	

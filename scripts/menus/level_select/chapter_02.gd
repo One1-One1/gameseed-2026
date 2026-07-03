@@ -11,6 +11,9 @@ const LEVELS = [
 	"res://levels/ch_02/level_05.json",
 ]
 
+func _ready() -> void:
+	AudioManager.play_bgm(AudioManager.BGM.MAIN_MENU)
+
 
 func _on_button_pressed() -> void:
 	get_tree().change_scene_to_file("res://scenes/menus/level_select/Chapter1.tscn")
