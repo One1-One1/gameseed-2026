@@ -1,32 +1,76 @@
 {
-  "name": "level_01",
-  "grid_size": 5,
-  "moves": 15,
-  "parcel_type": "normal",
-  "start_cell": [1, 0],
-  "end_cell": [3, 0],
-  "debris": [],
+  "name": "Level_03",
+  "grid_size": 9,
+  "moves": 9,
+  "parcel_type": "fragile",
+  "start_cell": [
+	4,
+	4
+  ],
+  "end_cell": [
+	6,
+	4
+  ],
+  "debris": [
+	[
+	  0,
+	  0
+	],
+	[
+	  1,
+	  0
+	],
+	[
+	  2,
+	  0
+	],
+	[
+	  8,
+	  0
+	],
+	[
+	  5,
+	  2
+	],
+	[
+	  5,
+	  3
+	],
+	[
+	  5,
+	  4
+	],
+	[
+	  4,
+	  5
+	],
+	[
+	  5,
+	  5
+	],
+	[
+	  0,
+	  7
+	],
+	[
+	  0,
+	  8
+	],
+	[
+	  1,
+	  8
+	]
+  ],
   "houses": [
-    [0, 0],
-    [2, 0],
-    [4, 0],
-    [0, 1],
-    [2, 1],
-    [4, 1],
-    [0, 2],
-    [2, 2],
-    [4, 2],
-    [0, 3],
-    [2, 3],
-    [4, 3],
-    [0, 4],
-    [4, 4]
+	[
+	  6,
+	  3
+	]
   ],
   "asteroids": [],
   "blackholes": [],
   "pirates": [],
   "portals": [],
   "hotspots": [],
-  "star_thresholds": [5, 3],
-  "dialogue": {}
+  "star_thresholds": [4, 3],
 }

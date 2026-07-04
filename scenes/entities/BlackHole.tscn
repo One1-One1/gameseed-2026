@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cvd4mc3kgtki8"]
 
 [ext_resource type="Script" uid="uid://dm8m5g38ga4jw" path="res://scripts/entities/blackhole.gd" id="1_itpj1"]
-[ext_resource type="Texture2D" uid="uid://dg1esfdmpoen8" path="res://assets/sprites/entities/blackhole.png" id="2_l5k6b"]
+[ext_resource type="Texture2D" uid="uid://cog2p3t7hawyj" path="res://assets/sprites/entities/Blackhole.png" id="2_mvbhr"]
 
 [node name="Blackhole" type="Node2D" unique_id=1032715542]
 script = ExtResource("1_itpj1")
@@ -9,4 +9,4 @@ script = ExtResource("1_itpj1")
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1634588907]
 position = Vector2(0, 1)
 scale = Vector2(0.5, 0.5)
-texture = ExtResource("2_l5k6b")
+texture = ExtResource("2_mvbhr")

@@ -105,37 +105,78 @@ offset_top = 168.0
 offset_right = 384.0
 offset_bottom = 361.0
 level_number = "1"
+level_path = "res://levels/ch_01/Level_01.json"
 button_texture = ExtResource("11_uiey4")
 
 [node name="TextureButton2" parent="." unique_id=1612571890 instance=ExtResource("10_16aft")]
 layout_mode = 0
-offset_left = 414.0
-offset_top = 408.0
-offset_right = 607.0
-offset_bottom = 601.0
+offset_left = 417.0
+offset_top = 196.0
+offset_right = 610.0
+offset_bottom = 389.0
 level_number = "2"
 level_path = "res://levels/ch_01/level_02.json"
 button_texture = ExtResource("11_16aft")
 
 [node name="TextureButton3" parent="." unique_id=671207987 instance=ExtResource("10_16aft")]
 layout_mode = 0
-offset_left = 697.0
-offset_top = 197.0
-offset_right = 890.0
-offset_bottom = 390.0
+offset_left = 652.0
+offset_top = 165.0
+offset_right = 845.0
+offset_bottom = 358.0
 level_number = "3"
 level_path = "res://levels/ch_01/level_03.json"
 button_texture = ExtResource("12_16aft")
 
 [node name="TextureButton4" parent="." unique_id=2009904197 instance=ExtResource("10_16aft")]
 layout_mode = 0
-offset_left = 895.0
-offset_top = 341.0
-offset_right = 1088.0
-offset_bottom = 534.0
+offset_left = 863.0
+offset_top = 215.0
+offset_right = 1056.0
+offset_bottom = 408.0
 level_number = "4"
 level_path = "res://levels/ch_01/level_04.json"
 button_texture = ExtResource("13_uiey4")
+
+[node name="TextureButton5" parent="." unique_id=1894070754 instance=ExtResource("10_16aft")]
+layout_mode = 0
+offset_left = 187.0
+offset_top = 375.0
+offset_right = 380.0
+offset_bottom = 568.0
+level_number = "5"
+level_path = "res://levels/ch_01/level_04.json"
+button_texture = ExtResource("11_16aft")
+
+[node name="TextureButton6" parent="." unique_id=474720424 instance=ExtResource("10_16aft")]
+layout_mode = 0
+offset_left = 413.0
+offset_top = 424.0
+offset_right = 606.0
+offset_bottom = 617.0
+level_number = "6"
+level_path = "res://levels/ch_01/level_04.json"
+button_texture = ExtResource("12_16aft")
+
+[node name="TextureButton7" parent="." unique_id=700119874 instance=ExtResource("10_16aft")]
+layout_mode = 0
+offset_left = 657.0
+offset_top = 377.0
+offset_right = 850.0
+offset_bottom = 570.0
+level_number = "7"
+level_path = "res://levels/ch_01/level_04.json"
+button_texture = ExtResource("13_uiey4")
+
+[node name="TextureButton8" parent="." unique_id=1231965551 instance=ExtResource("10_16aft")]
+layout_mode = 0
+offset_left = 873.0
+offset_top = 433.0
+offset_right = 1066.0
+offset_bottom = 626.0
+level_number = "4"
+level_path = "res://levels/ch_01/level_04.json"
+button_texture = ExtResource("11_uiey4")
 
 [node name="MainMenuButton" type="TextureButton" parent="." unique_id=850652886]
 layout_mode = 0

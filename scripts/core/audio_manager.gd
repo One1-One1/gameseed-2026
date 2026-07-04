@@ -24,20 +24,20 @@ enum BGM {
 
 const UI_SOUNDS: Dictionary = {
 	UI.CLICK: preload("res://assets/sfx/ui/click.wav"),
-	UI.STAR: preload("res://assets/sfx/ui/star.mp3")
+	UI.STAR: preload("res://assets/sfx/ui/starsound.wav")
 }
 
 const SFX_SOUNDS: Dictionary = {
 	SFX.MOVE: preload("res://assets/sfx/player/move.wav"),
 	SFX.DASH: preload("res://assets/sfx/player/dash.wav"),
-	SFX.TALK: preload("res://assets/sfx/ui/talk.mp3"),
-	SFX.DIE: preload("res://assets/sfx/player/death.mp3"),
-	SFX.PIRATE_NOTICE: preload("res://assets/sfx/entities/pirate_notice.mp3"),
+	SFX.TALK: preload("res://assets/sfx/ui/talk.wav"),
+	SFX.DIE: preload("res://assets/sfx/player/death.wav"),
+	SFX.PIRATE_NOTICE: preload("res://assets/sfx/entities/alert.wav"),
 }
 
 const BGM_SOUNDS: Dictionary = {
-	BGM.MAIN_MENU: preload("res://assets/bgm/main_menu.mp3"),
-	BGM.GAME: preload("res://assets/bgm/game.mp3"),
+	BGM.MAIN_MENU: preload("res://assets/bgm/spacebound_01ost.wav"),
+	BGM.GAME: preload("res://assets/bgm/spacepuzzle_02ost.wav"),
 }
 
 

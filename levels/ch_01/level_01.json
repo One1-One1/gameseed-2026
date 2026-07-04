@@ -1,76 +1,84 @@
 {
-  "name": "level_01",
+  "name": "Level_01",
   "grid_size": 8,
-  "moves": 15,
-  "parcel_type": "fragile",
-  "start_cell": [0, 0],
-  "end_cell": [7, 7],
+  "moves": 6,
+  "parcel_type": "normal",
+  "start_cell": [
+	0,
+	3
+  ],
+  "end_cell": [
+	6,
+	6
+  ],
   "debris": [
-    [0, 4],
-    [1, 4],
-    [0, 5],
-    [1, 5]
+	[
+	  2,
+	  0
+	],
+	[
+	  3,
+	  0
+	],
+	[
+	  4,
+	  0
+	],
+	[
+	  2,
+	  1
+	],
+	[
+	  3,
+	  1
+	],
+	[
+	  4,
+	  1
+	],
+	[
+	  5,
+	  1
+	],
+	[
+	  3,
+	  2
+	],
+	[
+	  4,
+	  2
+	],
+	[
+	  0,
+	  6
+	],
+	[
+	  1,
+	  6
+	],
+	[
+	  0,
+	  7
+	],
+	[
+	  1,
+	  7
+	],
+	[
+	  2,
+	  7
+	]
   ],
-  "houses": [[4, 0]],
-  "asteroids": [
-    {
-      "cell": {
-        "x": 0,
-        "y": 2
-      },
-      "path": [
-        [0, 2],
-        [1, 2],
-        [2, 2],
-        [3, 2],
-        [4, 2],
-        [5, 2],
-        [6, 2],
-        [7, 2]
-      ]
-    },
-    {
-      "cell": {
-        "x": 7,
-        "y": 4
-      },
-      "path": [
-        [7, 4],
-        [6, 4],
-        [5, 4],
-        [4, 4],
-        [4, 5],
-        [4, 6],
-        [3, 6],
-        [2, 6],
-        [1, 6],
-        [0, 6]
-      ]
-    }
+  "houses": [
+	[
+	  6,
+	  7
+	]
   ],
-  "blackholes": [[5, 5]],
-  "pirates": [[2, 4]],
+  "asteroids": [],
+  "blackholes": [],
+  "pirates": [],
   "portals": [],
   "hotspots": [],
-  "star_thresholds": [5, 3],
-  "dialogue": {
-    "positions": {
-      "left": "Cahyo",
-      "right": "Boss"
-    },
-    "lines": [
-      {
-        "character": "Cahyo",
-        "text": "Another delivery!? I just got back from the last one!"
-      },
-      {
-        "character": "Boss",
-        "text": "Just deliver the package, no questions."
-      },
-      {
-        "character": "Cahyo",
-        "text": "I'm definitely working overtime after this. I hope the pay is worth it."
-      }
-    ]
-  }
+  "star_thresholds": [4, 3],
 }

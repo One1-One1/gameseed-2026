@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://7p2p8ameynj0" path="res://scripts/entities/pirate.gd" id="1_hktas"]
 [ext_resource type="Texture2D" uid="uid://cywfgcx2nqjrm" path="res://assets/sprites/entities/pirate.png" id="2_3350u"]
-[ext_resource type="AudioStream" uid="uid://c8fwxdcuaipjg" path="res://assets/sfx/entities/pirate_notice.mp3" id="3_ran7y"]
+[ext_resource type="AudioStream" uid="uid://cvfgk25fofw34" path="res://assets/sfx/entities/alert.wav" id="3_3350u"]
 
 [node name="Pirate" type="Node2D" unique_id=1763503299]
 script = ExtResource("1_hktas")
@@ -13,4 +13,4 @@ scale = Vector2(0.06, 0.06)
 texture = ExtResource("2_3350u")
 
 [node name="SFX_Found" type="AudioStreamPlayer2D" parent="." unique_id=101451442]
-stream = ExtResource("3_ran7y")
+stream = ExtResource("3_3350u")
